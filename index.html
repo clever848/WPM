@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>word per minute</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="title"><span>W</span>ords <span>P</span>er<span> M</span>inute</div>
+        <div class="levels">
+            <div class="30s sub-level">30 seconds</div>
+            <div class="60s sub-level">60 seconds</div>
+            <div class="120s sub-level">120 seconds</div>
+            <div class="1page sub-level">1 page</div>
+            <div class="2page sub-level">2 page</div>
+        </div>
+        <div class="main">
+            <div class="input">
+                <div class="paragraph"></div>
+                <div class="user-inp"></div>
+            </div>
+            <div class="details">
+                <div class="time"></div>
+                <button class="restart">Restart</button>
+                <button class="home">Home</button>
+            </div>
+        </div>
+        <div class="layout"></div>
+        <div class="finish">
+            <div class="img-cont">
+                <img class="img" src="images/rocket.jpg">
+            </div>
+            <div class="finish-1">
+                <div class="wpm">WPM : 0</div>
+                <div class="cpm">CPM : 0</div>
+                <div class="incorrect">incorrect : 0</div>
+                <button class="restart">Restart</button>
+                <button class="home">Home</button>
+            </div>
+        </div>
+    </div>
+    <script src="new1.js"></script>
+</body>
+</html>
